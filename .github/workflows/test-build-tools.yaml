@@ -26,7 +26,7 @@ jobs:
 
   test-build-tools:
     needs: [load-image-metadata]
-    uses: ppat/github-workflows/.github/workflows/build-docker-image.yaml@bd0f4ff0d64b30c217a45bf3fbdc530c06bb5586 # v9.0.0
+    uses: ppat/github-workflows/.github/workflows/build-docker-image.yaml@dbe9822201584913b56e56abb94fe9e7b7e9352e # v10.1.0
     with:
       image_context_path: tools
       label_title: ${{ needs.load-image-metadata.outputs.label_title }}
