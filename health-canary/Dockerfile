@@ -1,6 +1,6 @@
 # Binaries are fetched on the build platform and verified against the checksums each upstream
 # publishes next to its release, so the arm64 image needs no emulation for this stage.
-FROM --platform=$BUILDPLATFORM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS download
+FROM --platform=$BUILDPLATFORM alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS download
 ARG TARGETARCH
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 
@@ -34,7 +34,7 @@ RUN case "${TARGETARCH}" in \
 
 
 # =======================================================================================================================================
-FROM --platform=$TARGETPLATFORM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+FROM --platform=$TARGETPLATFORM alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
 RUN --mount=type=cache,target=/var/cache/apk,sharing=locked \
     apk add \
