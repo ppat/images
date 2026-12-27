@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   renovate:
-    uses: ppat/github-workflows/.github/workflows/renovate.yaml@dbe9822201584913b56e56abb94fe9e7b7e9352e # v10.1.0
+    uses: ppat/github-workflows/.github/workflows/renovate.yaml@dce4e065f56cd10cf006748165b3734fd7e2016c # v11.0.0
     with:
       dry_run: ${{ github.event_name == 'pull_request' }}
       git_ref: ${{ github.head_ref || github.ref }}

@@ -98,7 +98,7 @@ jobs:
 
   publish:
     needs: [load-image-metadata, create-release]
-    uses: ppat/github-workflows/.github/workflows/build-docker-image.yaml@dbe9822201584913b56e56abb94fe9e7b7e9352e # v10.1.0
+    uses: ppat/github-workflows/.github/workflows/build-docker-image.yaml@dce4e065f56cd10cf006748165b3734fd7e2016c # v11.0.0
     with:
       image_context_path: ${{ inputs.image_name }}
       dockerhub_repository: ppatlabs/${{ inputs.image_name }}
