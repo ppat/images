@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   update-aqua-checksums:
-    uses: ppat/github-workflows/.github/workflows/update-aqua-checksums.yaml@dce4e065f56cd10cf006748165b3734fd7e2016c # v11.0.0
+    uses: ppat/github-workflows/.github/workflows/update-aqua-checksums.yaml@bf68c6f93f300edad60da04f10e8f867ac47a4d0 # v12.0.0
     with:
       git_ref: ${{ github.head_ref || github.ref_name }}
       aqua_dirs: |
