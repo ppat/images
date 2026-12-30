@@ -15,7 +15,7 @@
 #     20.19.2 and Ubuntu 26.04 packages 22.22.1 -- the latter two patch releases below the floor.
 #   - The official Node image republishes same-day when either Debian slim or Node itself moves,
 #     which is faster than the distro bases turn over on their own.
-FROM --platform=$TARGETPLATFORM node:26-trixie-slim@sha256:e4db4c914bf8ad241bd24804fc25d272d89bad97e68cdc8a1414862790a02c39
+FROM --platform=$TARGETPLATFORM node:26-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e
 ARG TARGETARCH
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
