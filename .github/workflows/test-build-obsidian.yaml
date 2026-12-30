@@ -26,7 +26,7 @@ jobs:
 
   test-build-obsidian:
     needs: [load-image-metadata]
-    uses: ppat/github-workflows/.github/workflows/build-docker-image.yaml@dce4e065f56cd10cf006748165b3734fd7e2016c # v11.0.0
+    uses: ppat/github-workflows/.github/workflows/build-docker-image.yaml@bf68c6f93f300edad60da04f10e8f867ac47a4d0 # v12.0.0
     with:
       image_context_path: obsidian
       label_title: ${{ needs.load-image-metadata.outputs.label_title }}
