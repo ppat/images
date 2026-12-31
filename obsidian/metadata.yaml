@@ -1,6 +1,6 @@
 ---
 # renovate: datasource=github-releases depName=obsidianmd/obsidian-releases
-image_version: "1.15.1"
+image_version: "1.16.2"
 
 label_title: "obsidian"
 label_description: "Headless Obsidian with the Local REST API plugin, Tasks, and Dataview baked in and auto-trusted."
